@@ -17,5 +17,5 @@ Outside my architecture work, I run Altair Fabrics — the Australian partner fo
 
 
 
-[altairfabrics.com]([https://example.com](https://altairfabrics.com)){target="_blank"}
+[altairfabrics.com](https://altairfabrics.com)
 
