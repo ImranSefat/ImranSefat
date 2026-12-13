@@ -17,3 +17,5 @@ Outside my architecture work, I run Altair Fabrics — the Australian partner fo
 
 
 [altairfabrics.com](https://altairfabrics.com)
+[altairfabrics.com]([https://example.com](https://altairfabrics.com)){target="_blank"}
+
